@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "KachalinSemen_PRAK8_WPF/1.0.0": {
+        "runtime": {
+          "KachalinSemen_PRAK8_WPF.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "KachalinSemen_PRAK8_WPF/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
